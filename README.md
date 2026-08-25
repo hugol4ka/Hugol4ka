@@ -1,14 +1,13 @@
-  # Hello, Je m'apelle Hugo ! 👋 
+# Hello, Je m'appelle Hugo ! 👋
 
-### 🚀 Développeur curieux & passioné !
+### 🚀 Développeur curieux & passionné !
 
 - 🔭 Je travaille actuellement sur le développement **Agentic AI**
 - 🌱 J'apprends et je me perfectionne constamment sur les nouvelles technologies et leurs différents langages.
 
-
 📫 Pour me joindre :
-- **Linkedin: https://www.linkedin.com/in/hugo-lacassagne/**
-- **Mail: hugolaca12300@gmail.com**
+- **LinkedIn** : https://www.linkedin.com/in/hugo-lacassagne/
+- **Mail** : hugolaca12300@gmail.com
 
 ---
 
@@ -33,13 +32,26 @@ Voici les langages, outils et environnements que j'utilise au quotidien :
 
 ---
 
+### 🚧 Projets récents
+
+**🤖 [Onboarding-Agent](https://github.com/Hugol4ka/holberton-onboard-agent)** *(Projet collaboratif)*
+Une application web conçu pour un hackathon Holberton de 3 jours, avec un agent IA branché sur des outils à vrais effets de bord— création d'issue Git, envoi de message, écriture en base, génération de document, événement calendrier. L'utilisateur exprime une intention en langage naturel, l'agent construit un plan d'actions, l'affiche, et attend une validation humaine, action par action, avant d'exécuter quoi que ce soit.
+Le cœur technique : tool calling avec effets de bord, pattern human-in-the-loop, idempotence, journal d'audit annulable.
+`Docker Compose` · `FastAPI` · `Streamlit` · `MCP (FastMCP)` · `LiteLLM` · `Ollama` · `SQLite`
+
+**🌐 [Studio Bougnat](#)** *(Projet collaboratif)*
+Création du site et de son back-office : carte interactive des établissements du Massif central installés à Paris, blog, formulaire de contact, zone authentifiée pour que le client gère son contenu. Front en binôme avec un développeur back.
+`Next.js 16` · `React 19` · `TypeScript` · `Supabase` · `Leaflet`
+
+---
+
 ### 📊 Mes Statistiques GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Hugol4ka&show_icons=true&theme=tokyonight&count_private=true" alt="Mes stats GitHub" height="195" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Hugol4ka&layout=compact&theme=tokyonight" alt="Mes langages" height="195" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Hugol4ka&show_icons=true&theme=tokyonight&count_private=true" alt="Mes stats GitHub" height="195" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hugol4ka&layout=compact&theme=tokyonight" alt="Mes langages" height="195" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hugol4ka&theme=tokyonight" alt="Mon streak de commits" />
+  <img src="https://streak-stats.demolab.com/?user=Hugol4ka&theme=tokyonight" alt="Mon streak de commits" />
 </p>
